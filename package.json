@@ -1,0 +1,44 @@
+{
+  "name": "Main",
+  "private": true,
+  "type": "module",
+  "description": "Personal Website from a non web developer",
+  "version": "0.2.0",
+  "author": "Your Name <you@example.com>",
+  "dependencies": {
+    "@astrojs/react": "^4.2.0",
+    "astro": "^5.5.0",
+    "bootstrap": "^5.3.2",
+    "framer-motion": "^10.16.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-simple-typewriter": "^5.0.1",
+    "sass": "^1.69.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "prettier": "^3.1.0",
+    "vitest": "^3.2.7"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "astro"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "dev": "astro dev --host",
+    "start": "astro dev --host",
+    "build": "astro build",
+    "preview": "astro preview --host",
+    "test": "vitest run",
+    "test:e2e": "astro build && playwright test",
+    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md}\"",
+    "clean": "node -e \"for (const d of ['dist', '.astro']) require('fs').rmSync(d, { recursive: true, force: true })\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/"
+  }
+}
